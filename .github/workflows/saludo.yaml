@@ -14,4 +14,4 @@ jobs:
       - name: Saludo desde main
         run: echo "Hola desde main, mi nombre es Mayli"
       - name: Saludo desde develop
-     run: echo "Hola desde main, mi nombre es Mayli"
+        run: echo "Hola desde main, mi nombre es Mayli"
